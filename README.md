@@ -22,6 +22,6 @@ To update later, click **Check For Updates** in the program and install the new 
 
 ## Privacy
 
-Packets are read on your own computer and never sent anywhere. The program goes online only when you click Check For Updates, to ask GitHub for the newest version number.
+Packets are read on your own computer and never sent anywhere. Nothing about a case is saved: what you type and tick is cleared when you close the program or open another packet. If you use Save List, you choose where that file goes. The program goes online only when you click Check For Updates, to ask GitHub for the newest version number.
 
 It is a proofreading aid, not legal advice.
